@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 13 主题图标（单色） -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:pathData="M54,20 a34,34 0 1,0 0.001,0"
+        android:strokeColor="#000000"
+        android:strokeWidth="5"
+        android:fillColor="#00000000" />
+    <group
+        android:pivotX="73"
+        android:pivotY="47"
+        android:scaleX="0.8"
+        android:scaleY="0.8"
+        android:translateX="-19"
+        android:translateY="7">
+        <path
+            android:fillColor="#000000"
+            android:pathData="M66,22 L66,60.2 A13,13 0 1,0 72,71.2 L72,36 L88,32 L88,58.2 A13,13 0 1,0 94,69.2 L94,20 Z" />
+    </group>
+</vector>

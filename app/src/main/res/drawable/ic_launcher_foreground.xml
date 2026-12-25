@@ -1,16 +1,25 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- 自有图标：电光蓝底 + 白色音符与向下箭头 -->
+<!-- 白色半透明圆环 + 中央白色粗体八分音符，重要图形落在自适应图标安全区内 -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="108dp"
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
-    <!-- 音符 -->
     <path
-        android:fillColor="#FFFFFF"
-        android:pathData="M62,24 L62,58.5 A11,11 0 1,0 62,68 A11,11 0 1,0 62,58.5 M62,24 L80,20 L80,52.5 A11,11 0 1,0 80,62 A11,11 0 1,0 80,52.5 L80,20 L62,24 Z" />
-    <!-- 下载箭头 -->
-    <path
-        android:fillColor="#FFFFFF"
-        android:pathData="M33,58 L41,58 L41,72 L47,72 L37,84 L27,72 L33,72 Z" />
+        android:pathData="M54,20 a34,34 0 1,0 0.001,0"
+        android:strokeColor="#FFFFFF"
+        android:strokeAlpha="0.55"
+        android:strokeWidth="5"
+        android:fillColor="#00000000" />
+    <group
+        android:pivotX="73"
+        android:pivotY="47"
+        android:scaleX="0.8"
+        android:scaleY="0.8"
+        android:translateX="-19"
+        android:translateY="7">
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M66,22 L66,60.2 A13,13 0 1,0 72,71.2 L72,36 L88,32 L88,58.2 A13,13 0 1,0 94,69.2 L94,20 Z" />
+    </group>
 </vector>
