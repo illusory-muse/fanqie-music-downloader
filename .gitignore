@@ -1,0 +1,13 @@
+*.iml
+.gradle/
+local.properties
+/build/
+/app/build/
+keystore/
+*.jks
+*.keystore
+local-test/
+*.m4a
+*.lrc
+*.cover.jpg
+landing.html
